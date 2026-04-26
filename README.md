@@ -1,0 +1,1 @@
+# capgemini-project-scissor-paper-rock
